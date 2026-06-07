@@ -1,0 +1,12 @@
+# Dependências do projeto (notebooks de análise)
+# Instale com: pip install -r requirements.txt
+
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+seaborn>=0.12
+statsmodels>=0.14
+
+# Ambiente de execução dos notebooks
+jupyter>=1.0
+notebook>=7.0
